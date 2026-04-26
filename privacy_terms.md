@@ -1,5 +1,6 @@
 # 簡單天氣 隱私權政策與服務條款
-最近更新日期：2026年2月1日
+
+最近更新日期：2026年4月26日
 
 第一部分：隱私權政策 (Privacy Policy)
 簡單天氣（以下簡稱「我們」）非常重視您的隱私。本隱私權政策說明我們如何處理您的資訊。
@@ -21,15 +22,36 @@
 
     我們鄭重聲明，本應用程式不投放任何第三方廣告。我們不會收集使用者的廣告識別碼 (Advertising ID)，也不會將您的資料出售或分享給行銷公司進行使用者行為分析。
 
-3. 第三方服務
+3. 第三方服務與資料來源
 
-    本應用程式使用以下第三方服務來提供天氣數據與技術支援：
+    本應用程式使用以下第三方服務、資料與素材：
 
-    中央氣象署、Apple WeatherKit、Google 天氣： 用於獲取天氣數據。
+    A. 即時天氣與測站資料
 
-    天氣Icon的來源為[Leya Cherkasova](https://www.figma.com/community/file/1059229179375580154/weather-icons-kit)
+    - 中央氣象署 (CWA)：開放資料平臺，依政府資料開放授權使用。
+    - Apple WeatherKit：使用 Apple 提供之氣象資料 API。
+    - Google 天氣 (Google Weather API)：使用 Google 提供之氣象資料 API。
 
-    Google Firebase (Analytics/Crashlytics)： 用於匿名分析 App 當機原因與基本使用量（如開啟次數），以協助優化體驗。
+    B. 數值預報資料 (Numerical Forecast)
+
+    - 中央氣象署 WRFD 數值預報模式（3km / 15km）：取自中央氣象署開放資料平臺，依政府資料開放授權使用。
+    - 中央氣象署提供之 GFS (Global Forecast System) 全球預報資料：取自中央氣象署開放資料平臺，依政府資料開放授權使用。
+    - ECMWF IFS Open Data (European Centre for Medium-Range Weather Forecasts)：依 ECMWF Open Data 條款 (Creative Commons CC BY 4.0) 使用。
+
+    C. 地圖與地理資料
+
+    - 底圖瓦片：© [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors，依 ODbL 授權；視覺樣式由 [CARTO](https://carto.com/attributions) 提供。
+    - 海岸線與國界向量資料：[Natural Earth](https://www.naturalearthdata.com/) (Public Domain)。
+
+    D. 雷達回波圖
+    - 雷達合成回波圖取自中央氣象署開放資料平臺。
+
+    E. 圖示與素材
+    - 天氣圖示：[Leya Cherkasova - Weather Icons Kit](https://www.figma.com/community/file/1059229179375580154/weather-icons-kit)。
+
+    F. 技術與分析服務
+    - Google Firebase (Analytics / Crashlytics / Remote Config / Cloud Messaging)：用於匿名分析 App 當機原因與基本使用量（如開啟次數），以協助優化體驗。
+    - RevenueCat：用於處理 App 內購買與訂閱授權驗證。
 
 4. 政策變更
 
