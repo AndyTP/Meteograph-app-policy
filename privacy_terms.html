@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>簡單天氣 隱私權政策與服務條款</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1c1c1e;
+      --muted: #6c6c70;
+      --link: #0a84ff;
+      --border: #e5e5ea;
+      --accent: #1a73e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1c1e;
+        --fg: #f2f2f7;
+        --muted: #98989f;
+        --link: #64b5f6;
+        --border: #38383a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC",
+        "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      text-align: center;
+      font-size: 1.75rem;
+      margin: 16px 0 4px;
+      font-weight: 700;
+    }
+    .updated {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--accent);
+    }
+    h3 {
+      font-size: 1.1rem;
+      margin: 24px 0 8px;
+      color: var(--fg);
+    }
+    h4 {
+      font-size: 1rem;
+      margin: 18px 0 6px;
+      color: var(--fg);
+    }
+    p { margin: 8px 0; }
+    ul {
+      padding-left: 1.5em;
+      margin: 8px 0;
+    }
+    li { margin: 4px 0; }
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .section-block {
+      margin-left: 8px;
+    }
+    .label {
+      font-weight: 600;
+      color: var(--fg);
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>簡單天氣 隱私權政策與服務條款</h1>
+  <p class="updated">最近更新日期：2026 年 4 月 26 日</p>
+
+  <h2>第一部分：隱私權政策 (Privacy Policy)</h2>
+  <p>簡單天氣（以下簡稱「我們」）非常重視您的隱私。本隱私權政策說明我們如何處理您的資訊。</p>
+
+  <h3>1. 我們收集與使用的資訊</h3>
+  <p>由於本應用程式不包含任何廣告投放，我們收集的資料僅限於維持應用程式核心功能（天氣查詢）與改善穩定性所需：</p>
+
+  <div class="section-block">
+    <h4>A. 位置資訊 (Location Data)</h4>
+    <p><span class="label">用途：</span>本應用程式會請求存取您的位置權限（粗略或精確位置），這僅用於向氣象資料供應商查詢您當地的即時天氣與預報。我們不會將您的位置歷程記錄儲存於我們的伺服器中。</p>
+    <p><span class="label">資料處理：</span>您的位置座標僅在您的裝置與氣象資料 API 之間傳輸。</p>
+
+    <h4>B. 應用程式效能資料 (Log Data)</h4>
+    <p>為了修正程式錯誤 (Bug)，當應用程式發生崩潰時，我們可能會透過第三方服務（如 Firebase Crashlytics）收集匿名的除錯紀錄。這些紀錄包含裝置型號、作業系統版本及崩潰當下的堆疊追蹤 (Stack trace)，不包含您的個人身分識別資料。</p>
+  </div>
+
+  <h3>2. 無廣告聲明 (No Ads Policy)</h3>
+  <p>我們鄭重聲明，本應用程式不投放任何第三方廣告。我們不會收集使用者的廣告識別碼 (Advertising ID)，也不會將您的資料出售或分享給行銷公司進行使用者行為分析。</p>
+
+  <h3>3. 第三方服務與資料來源</h3>
+  <p>本應用程式使用以下第三方服務、資料與素材：</p>
+
+  <div class="section-block">
+    <h4>A. 即時天氣與測站資料</h4>
+    <ul>
+      <li>中央氣象署 (CWA)：開放資料平臺，依政府資料開放授權使用。</li>
+      <li>Apple WeatherKit：使用 Apple 提供之氣象資料 API。</li>
+      <li>Google 天氣 (Google Weather API)：使用 Google 提供之氣象資料 API。</li>
+    </ul>
+
+    <h4>B. 數值預報資料 (Numerical Forecast)</h4>
+    <ul>
+      <li>中央氣象署 WRFD 數值預報模式（3km / 15km）：取自中央氣象署開放資料平臺，依政府資料開放授權使用。</li>
+      <li>中央氣象署提供之 GFS (Global Forecast System) 全球預報資料：取自中央氣象署開放資料平臺，依政府資料開放授權使用。</li>
+      <li>ECMWF IFS Open Data (European Centre for Medium-Range Weather Forecasts)：依 ECMWF Open Data 條款 (Creative Commons CC BY 4.0) 使用。</li>
+    </ul>
+
+    <h4>C. 地圖與地理資料</h4>
+    <ul>
+      <li>底圖瓦片：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors，依 ODbL 授權；視覺樣式由 <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a> 提供。</li>
+      <li>海岸線與國界向量資料：<a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (Public Domain)。</li>
+    </ul>
+
+    <h4>D. 雷達回波圖</h4>
+    <ul>
+      <li>雷達合成回波圖取自中央氣象署開放資料平臺。</li>
+    </ul>
+
+    <h4>E. 圖示與素材</h4>
+    <ul>
+      <li>天氣圖示：<a href="https://www.figma.com/community/file/1059229179375580154/weather-icons-kit" target="_blank" rel="noopener">Leya Cherkasova - Weather Icons Kit</a>。</li>
+    </ul>
+
+    <h4>F. 技術與分析服務</h4>
+    <ul>
+      <li>Google Firebase (Analytics / Crashlytics / Remote Config / Cloud Messaging)：用於匿名分析 App 當機原因與基本使用量（如開啟次數），以協助優化體驗。</li>
+      <li>RevenueCat：用於處理 App 內購買與訂閱授權驗證。</li>
+    </ul>
+  </div>
+
+  <h3>4. 政策變更</h3>
+  <p>我們保留隨時修改本隱私權政策的權利。重大變更將於新版應用程式發布時更新說明。</p>
+
+  <hr>
+
+  <h2>第二部分：服務條款 (Terms of Service)</h2>
+  <p>下載、安裝或使用本應用程式，即代表您同意以下條款：</p>
+
+  <h3>1. 使用授權</h3>
+  <p>我們授予您個人的、非獨佔的權利，僅限於在您擁有的裝置上使用本應用程式。您不得對本應用程式進行反向工程、破解、或未經授權的重新分發。</p>
+
+  <h3>2. 氣象資料免責聲明（重要）</h3>
+  <p><span class="label">資料準確性：</span>氣象預報本質上具有不確定性。本應用程式顯示的所有天氣資訊（包含溫度、降雨機率、颱風路徑等）來自於中央氣象署及第三方機構或演算法推算，僅供參考。</p>
+  <p><span class="label">非唯一依據：</span>本應用程式資訊不得作為您航海、航空、登山溯溪或其他涉及人身安全之專業活動的唯一依據。若因氣象資料與實際狀況不符而導致任何財產損失或人身傷害，我們概不負責。</p>
+
+  <h3>3. 服務變更與終止</h3>
+  <p>我們致力於維持服務運作，但保留隨時修改功能、暫停服務（例如氣象 API 來源維修或終止）的權利，且無需預先通知。</p>
+
+  <h3>4. 適用法律</h3>
+  <p>本條款之解釋與適用，均應依照中華民國（台灣）法律為準據法。</p>
+
+  <footer>
+    <p><span class="label">聯絡我們</span></p>
+    <p>如果您對本隱私權政策或服務條款有任何疑問，請透過以下方式聯繫：</p>
+    <p>Email：<a href="mailto:hyl85224@gmail.com">hyl85224@gmail.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
