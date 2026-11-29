@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>台灣生活助理 支援 · MeteoGraph Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1c1c1e;
+      --muted: #6c6c70;
+      --link: #0a6cd6;
+      --border: #e5e5ea;
+      --accent: #1a73e8;
+      --chip: #f2f2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1c1e;
+        --fg: #f2f2f7;
+        --muted: #98989f;
+        --link: #64b5f6;
+        --border: #38383a;
+        --accent: #64b5f6;
+        --chip: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC",
+        "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+      padding: 16px 16px 64px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .lang-switch {
+      display: flex; justify-content: flex-end; gap: 8px;
+      position: sticky; top: 0; padding: 8px 0; background: var(--bg);
+    }
+    .lang-switch a {
+      padding: 6px 14px; border-radius: 999px; background: var(--chip);
+      color: var(--fg); font-size: 0.9rem; text-decoration: none;
+    }
+    .lang-switch a[aria-current="true"] { background: var(--accent); color: #fff; }
+    h1 { text-align: center; font-size: 1.6rem; margin: 16px 0 4px; font-weight: 700; }
+    .lead { text-align: center; color: var(--muted); margin-bottom: 24px; }
+    h2 {
+      font-size: 1.3rem; margin: 36px 0 12px; padding-bottom: 8px;
+      border-bottom: 2px solid var(--accent);
+    }
+    p { margin: 8px 0; }
+    ul, ol { padding-left: 1.4em; margin: 8px 0; }
+    li { margin: 4px 0; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .label { font-weight: 600; }
+    .contact {
+      background: var(--chip); border-radius: 12px; padding: 12px 16px; margin: 8px 0;
+    }
+    .contact .email { font-size: 1.15rem; font-weight: 600; }
+    details {
+      border-bottom: 1px solid var(--border); padding: 4px 0;
+    }
+    summary {
+      cursor: pointer; font-weight: 600; padding: 10px 0; list-style-position: outside;
+    }
+    details > *:not(summary) { margin-left: 4px; }
+    details[open] { padding-bottom: 12px; }
+    .path { white-space: nowrap; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    footer a { margin-right: 16px; }
+    /* 沒有 JavaScript 時兩種語言都顯示；有的話只顯示選到的語言 */
+    .js article[lang]:not(.active) { display: none; }
+  </style>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<main>
+  <div class="lang-switch">
+    <a href="?lang=zh" data-lang="zh-Hant">中文</a>
+    <a href="?lang=en" data-lang="en">English</a>
+  </div>
+
+  <!-- ====================== 中文 ====================== -->
+  <article lang="zh-Hant">
+    <h1>台灣生活助理 支援</h1>
+    <p class="lead">天氣、交通、記帳、旅遊，有問題都可以問我們。</p>
+
+    <h2>聯絡我們</h2>
+    <div class="contact">
+      <p><span class="label">在 App 裡回報（建議）：</span>到 <span class="path">「我的 › 其他 › 回報問題」</span>，可以附上截圖，App 會一起送出版本與裝置型號，方便我們找出問題。</p>
+      <p><span class="label">寫信給我們：</span></p>
+      <p class="email"><a href="mailto:hyl85224@gmail.com?subject=%E5%8F%B0%E7%81%A3%E7%94%9F%E6%B4%BB%E5%8A%A9%E7%90%86%20%E5%95%8F%E9%A1%8C%E5%9B%9E%E5%A0%B1">hyl85224@gmail.com</a></p>
+      <p>來信時請附上 App 版本（在「我的 › 其他 › 版本」）、iPhone 型號與 iOS 版本，以及問題發生的畫面。我們會盡快回覆。</p>
+    </div>
+
+    <h2>付費與訂閱</h2>
+    <details>
+      <summary>換手機或重裝 App 後，進階版不見了</summary>
+      <p>到 <span class="path">「我的 › 進階版 › 恢復購買」</span>。請確認 iPhone 登入的是當初購買的 Apple 帳號。</p>
+    </details>
+    <details>
+      <summary>怎麼取消訂閱？</summary>
+      <p>在 App 裡到 <span class="path">「我的 › 進階版 › 管理訂閱」</span>，或在 iPhone 的 <span class="path">「設定 › 你的名字 › 訂閱」</span> 取消。取消後可以使用到這一期結束，之後不會再扣款。</p>
+      <p>刪除 App 不會取消訂閱。</p>
+    </details>
+    <details>
+      <summary>怎麼申請退款？</summary>
+      <p>購買與退款都由 Apple 處理，我們無法直接退款。請到 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 申請。</p>
+    </details>
+    <details>
+      <summary>我在「簡單天氣」時期買了終身會員，還有效嗎？</summary>
+      <p>有效。舊的終身會員永久享有所有進階功能，包含之後新增的進階功能。如果沒有顯示，請到 <span class="path">「我的 › 進階版 › 恢復購買」</span>。</p>
+    </details>
+    <details>
+      <summary>免費版可以用哪些功能？</summary>
+      <p>交通、記帳、發票、旅遊（包含共享旅程與分帳），以及颱風、地震、停班停課通知都不用付費。進階版另外提供：儲存更多地點、地址與國外搜尋、72 小時測站歷史、圖資回放、不限數量的警報區域。</p>
+    </details>
+    <details>
+      <summary>續訂扣款失敗怎麼辦？</summary>
+      <p>到 iPhone 的 <span class="path">「設定 › 你的名字 › 付款與寄送」</span> 更新付款方式。Apple 提供的寬限期內，進階版會繼續有效。</p>
+    </details>
+
+    <h2>資料與帳號</h2>
+    <details>
+      <summary>記帳和發票資料會上傳嗎？換手機怎麼搬？</summary>
+      <p>個人記帳、發票、預算和沒有共享的旅程只存在你的手機，不會上傳到我們的伺服器。換手機時，用 iCloud 備份或電腦備份還原到新手機，資料會一起搬過去。</p>
+      <p>刪除 App 會刪除這些資料，而且無法復原。</p>
+    </details>
+    <details>
+      <summary>需要註冊帳號嗎？</summary>
+      <p>大多數功能不需要帳號。只有共享旅程（邀請同行者一起記帳）需要用 Apple 或 Google 登入。</p>
+    </details>
+    <details>
+      <summary>怎麼刪除帳號？</summary>
+      <p>到 <span class="path">「我的 › 帳號 › 刪除帳號」</span>，需要網路。你擁有的共享旅程，要先轉移給其他成員、停止共享或刪除。詳細說明見<a href="privacy_terms.html?lang=zh#zh-privacy">隱私權政策</a>。</p>
+    </details>
+
+    <h2>旅遊與共享旅程</h2>
+    <details>
+      <summary>怎麼邀請同行者一起記帳？</summary>
+      <p>打開旅程，點右上角 <span class="path">「⋯ › 邀請同行者」</span>，把邀請連結或 QR Code 傳給對方。可以選「可以編輯」或「只能看」。邀請連結 7 天後失效，可以重新產生。</p>
+    </details>
+    <details>
+      <summary>分帳金額怎麼算的？</summary>
+      <p>依每筆花費的付款人和分攤方式計算，外幣會換算成新台幣，最後算出最少次數的轉帳。金額僅供參考，實際付款請同行者之間確認。</p>
+    </details>
+
+    <h2>天氣與通知</h2>
+    <details>
+      <summary>收不到警報或降雨通知</summary>
+      <ol>
+        <li>到 iPhone 的 <span class="path">「設定 › 通知 › 台灣生活助理」</span>，確認「允許通知」已開啟。</li>
+        <li>到 App 的 <span class="path">「我的 › 推播通知」</span>，確認已訂閱警報區域或開啟降雨提醒。</li>
+        <li>降雨提醒需要定位權限設為「永遠」，才能在背景依你的位置提醒。</li>
+        <li>專注模式或「定時摘要」可能延後通知。</li>
+      </ol>
+    </details>
+    <details>
+      <summary>為什麼三種預報不一樣？</summary>
+      <p>中央氣象署、Apple 天氣、Google 天氣各自使用不同的預報模式與資料，結果會有差異。可以在完整天氣預報頁切換資料來源比較。</p>
+    </details>
+    <details>
+      <summary>怎麼加入主畫面小工具？</summary>
+      <p>在主畫面長按空白處，點左上角「編輯 › 加入小工具」，搜尋「台灣生活助理」，選擇「天氣」小工具與尺寸。</p>
+    </details>
+
+    <h2>交通</h2>
+    <details>
+      <summary>到站時間和實際不一樣</summary>
+      <p>到站時間來自交通部 TDX 運輸資料流通服務與各營運單位，可能因路況延遲或更新不及時而不準確，請以現場資訊與營運單位公告為準。標示「表定」的是時刻表時間，不是即時資料。</p>
+    </details>
+    <details>
+      <summary>怎麼在鎖定畫面看到站時間？</summary>
+      <p>在交通分頁設定好通勤常用站，開啟「在鎖定畫面顯示到站時間」。iPhone 的 <span class="path">「設定 › 台灣生活助理 › 即時動態」</span> 也要開啟。</p>
+    </details>
+
+    <h2>其他</h2>
+    <details>
+      <summary>怎麼切換 App 的語言？</summary>
+      <p>到 <span class="path">「我的 › 語言」</span>，可以選中文、English 或跟隨系統。</p>
+    </details>
+    <details>
+      <summary>資料來源</summary>
+      <p>天氣：中央氣象署、Apple 天氣、Google 天氣。交通：交通部 TDX 運輸資料流通服務。發票中獎號碼：財政部。匯率：財政部關務署、currency-api。</p>
+    </details>
+
+    <footer>
+      <a href="privacy_terms.html?lang=zh#zh-privacy">隱私權政策</a>
+      <a href="privacy_terms.html?lang=zh#zh-terms">使用條款</a>
+      <a href="mailto:hyl85224@gmail.com">hyl85224@gmail.com</a>
+    </footer>
+  </article>
+
+  <!-- ====================== English ====================== -->
+  <article lang="en">
+    <h1>MeteoGraph Support</h1>
+    <p class="lead">Questions about weather, transit, expenses or trips? We're here to help.</p>
+
+    <h2>Contact us</h2>
+    <div class="contact">
+      <p><span class="label">Report in the App (recommended):</span> go to <span class="path">Me › More › Report a problem</span>. You can attach screenshots, and the App includes its version and your device model so we can find the issue faster.</p>
+      <p><span class="label">Email us:</span></p>
+      <p class="email"><a href="mailto:hyl85224@gmail.com?subject=MeteoGraph%20Support">hyl85224@gmail.com</a></p>
+      <p>Please include the App version (Me › More › Version), your iPhone model and iOS version, and the screen where the problem happened. We'll reply as soon as we can.</p>
+    </div>
+
+    <h2>Purchases and subscriptions</h2>
+    <details>
+      <summary>Premium is missing after I switched phones or reinstalled</summary>
+      <p>Go to <span class="path">Me › Premium › Restore Purchases</span>. Make sure your iPhone is signed in with the Apple Account you used to buy it.</p>
+    </details>
+    <details>
+      <summary>How do I cancel my subscription?</summary>
+      <p>In the App, go to <span class="path">Me › Premium › Manage Subscription</span>, or on your iPhone go to <span class="path">Settings › your name › Subscriptions</span>. After canceling, Premium stays active until the end of the current period and you won't be charged again.</p>
+      <p>Deleting the App does not cancel your subscription.</p>
+    </details>
+    <details>
+      <summary>How do I request a refund?</summary>
+      <p>Apple handles all purchases and refunds, so we can't issue refunds directly. Request one at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+    </details>
+    <details>
+      <summary>I bought a lifetime purchase back when the App was called 簡單天氣. Is it still valid?</summary>
+      <p>Yes. Earlier lifetime purchases keep every Premium feature forever, including features added later. If it doesn't show, go to <span class="path">Me › Premium › Restore Purchases</span>.</p>
+    </details>
+    <details>
+      <summary>What's included without paying?</summary>
+      <p>Transit, expenses, receipts, trips (including shared trips and bill splitting), and typhoon, earthquake and work/school closure notifications are all included at no cost. Premium adds more saved places, address and overseas search, 72 hours of station history, imagery playback and unlimited alert areas.</p>
+    </details>
+    <details>
+      <summary>My renewal payment failed</summary>
+      <p>Update your payment method on your iPhone in <span class="path">Settings › your name › Payment &amp; Shipping</span>. Premium stays active during Apple's grace period.</p>
+    </details>
+
+    <h2>Data and accounts</h2>
+    <details>
+      <summary>Are my expenses and receipts uploaded? How do I move them to a new phone?</summary>
+      <p>Personal expenses, receipts, budgets and trips you haven't shared are stored only on your phone and never uploaded to our servers. When you switch phones, restore an iCloud or computer backup to the new phone and your data comes with it.</p>
+      <p>Deleting the App deletes this data, and it can't be recovered.</p>
+    </details>
+    <details>
+      <summary>Do I need an account?</summary>
+      <p>Most features need no account. Only shared trips (inviting companions to log expenses together) require signing in with Apple or Google.</p>
+    </details>
+    <details>
+      <summary>How do I delete my account?</summary>
+      <p>Go to <span class="path">Me › Account › Delete Account</span> (requires an internet connection). Shared trips you own must first be transferred to another member, stopped or deleted. See the <a href="privacy_terms.html?lang=en#en-privacy">Privacy Policy</a> for details.</p>
+    </details>
+
+    <h2>Trips and shared trips</h2>
+    <details>
+      <summary>How do I invite companions to log expenses together?</summary>
+      <p>Open a trip, tap <span class="path">⋯ › Invite Companions</span> in the top-right corner, and send the invite link or QR code. You can choose "Can Edit" or "View Only." Invite links expire after 7 days and can be regenerated.</p>
+    </details>
+    <details>
+      <summary>How are split amounts calculated?</summary>
+      <p>Based on who paid for each expense and how it's split. Foreign currencies are converted to NT$, and the App works out the fewest transfers to settle up. Amounts are for reference; please confirm actual payments with your companions.</p>
+    </details>
+
+    <h2>Weather and notifications</h2>
+    <details>
+      <summary>I'm not getting alerts or rain notifications</summary>
+      <ol>
+        <li>On your iPhone, go to <span class="path">Settings › Notifications › MeteoGraph</span> and make sure Allow Notifications is on.</li>
+        <li>In the App, go to <span class="path">Me › Notifications</span> and make sure you've subscribed to alert areas or turned on rain alerts.</li>
+        <li>Rain alerts need location access set to "Always" to notify you based on where you are.</li>
+        <li>Focus modes or Scheduled Summary may delay notifications.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>Why do the three forecasts differ?</summary>
+      <p>The Central Weather Administration, Apple Weather and Google Weather use different forecast models and data, so results vary. Switch data sources on the Full forecast screen to compare.</p>
+    </details>
+    <details>
+      <summary>How do I add a Home Screen widget?</summary>
+      <p>Touch and hold an empty area of the Home Screen, tap Edit › Add Widget in the top-left corner, search for MeteoGraph, and choose the Weather widget and a size.</p>
+    </details>
+
+    <h2>Transit</h2>
+    <details>
+      <summary>Arrival times don't match reality</summary>
+      <p>Arrival times come from the MOTC Transport Data eXchange (TDX) and transit operators and may be delayed or out of date because of traffic or update lag. Follow on-site information and operator announcements. Times marked "Sched." are timetable times, not live data.</p>
+    </details>
+    <details>
+      <summary>How do I see arrival times on the Lock Screen?</summary>
+      <p>Set up your commute stops in the Transit tab and turn on Show arrivals on Lock Screen. Live Activities must also be on in <span class="path">Settings › MeteoGraph</span> on your iPhone.</p>
+    </details>
+
+    <h2>Other</h2>
+    <details>
+      <summary>How do I change the App's language?</summary>
+      <p>Go to <span class="path">Me › Language</span> and choose 中文, English or System.</p>
+    </details>
+    <details>
+      <summary>Data sources</summary>
+      <p>Weather: Central Weather Administration, Apple Weather, Google Weather. Transit: MOTC Transport Data eXchange (TDX). Receipt lottery numbers: Ministry of Finance. Exchange rates: Customs Administration and currency-api.</p>
+    </details>
+
+    <footer>
+      <a href="privacy_terms.html?lang=en#en-privacy">Privacy Policy</a>
+      <a href="privacy_terms.html?lang=en#en-terms">Terms of Use</a>
+      <a href="mailto:hyl85224@gmail.com">hyl85224@gmail.com</a>
+    </footer>
+  </article>
+</main>
+<script>
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var want = params.get("lang");
+    if (!want) want = /^zh/i.test(navigator.language || "") ? "zh" : "en";
+    var lang = want === "en" ? "en" : "zh-Hant";
+    document.documentElement.lang = lang;
+    document.querySelectorAll("article[lang]").forEach(function (a) {
+      a.classList.toggle("active", a.lang === lang);
+    });
+    document.querySelectorAll(".lang-switch a").forEach(function (a) {
+      a.setAttribute("aria-current", a.dataset.lang === lang ? "true" : "false");
+    });
+  })();
+</script>
+</body>
+</html>
